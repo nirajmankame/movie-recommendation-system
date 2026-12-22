@@ -1,0 +1,26 @@
+movie_id,title,genres,director,keywords,year
+1,Inception,"Sci-Fi Thriller Action",Christopher Nolan,"dream heist subconscious mind bending reality",2010
+2,Interstellar,"Sci-Fi Drama Adventure",Christopher Nolan,"space travel black hole time dilation family",2014
+3,The Dark Knight,"Action Crime Drama",Christopher Nolan,"superhero vigilante gotham joker chaos justice",2008
+4,The Matrix,"Sci-Fi Action",Lana Wachowski,"simulation hacker reality ai rebellion cyberpunk",1999
+5,Blade Runner 2049,"Sci-Fi Drama Mystery",Denis Villeneuve,"android future cyberpunk detective dystopia",2017
+6,Arrival,"Sci-Fi Drama Mystery",Denis Villeneuve,"alien language time communication first contact",2016
+7,Dune,"Sci-Fi Adventure Drama",Denis Villeneuve,"desert planet prophecy empire politics sand",2021
+8,Shutter Island,"Thriller Mystery Drama",Martin Scorsese,"island asylum investigation twist mind",2010
+9,Se7en,"Crime Mystery Thriller",David Fincher,"detective serial killer dark suspense",1995
+10,Fight Club,"Drama Thriller",David Fincher,"identity underground rebellion consumerism twist",1999
+11,The Social Network,"Drama Biography",David Fincher,"startup technology university friendship ambition",2010
+12,3 Idiots,"Comedy Drama",Rajkumar Hirani,"engineering college friendship education dreams",2009
+13,PK,"Comedy Drama Sci-Fi",Rajkumar Hirani,"alien satire religion humor humanity",2014
+14,Dangal,"Biography Drama Sport",Nitesh Tiwari,"wrestling family coach determination india",2016
+15,Chhichhore,"Comedy Drama",Nitesh Tiwari,"college hostel friendship nostalgia failure",2019
+16,Drishyam,"Crime Drama Thriller",Nishikant Kamat,"family mystery investigation alibi suspense",2015
+17,Andhadhun,"Crime Thriller Comedy",Sriram Raghavan,"pianist blind murder twist suspense",2018
+18,Zindagi Na Milegi Dobara,"Drama Adventure Comedy",Zoya Akhtar,"road trip friendship spain self discovery",2011
+19,Yeh Jawaani Hai Deewani,"Romance Drama Comedy",Ayan Mukerji,"travel friendship wedding dreams youth",2013
+20,Taare Zameen Par,"Drama Family",Aamir Khan,"dyslexia teacher childhood art empathy",2007
+21,Parasite,"Thriller Drama Comedy",Bong Joon-ho,"class inequality family deception dark humor",2019
+22,Whiplash,"Drama Music",Damien Chazelle,"jazz drummer mentor obsession perfection",2014
+23,La La Land,"Romance Drama Music",Damien Chazelle,"jazz hollywood dreams love los angeles",2016
+24,The Shawshank Redemption,"Drama Crime",Frank Darabont,"prison hope friendship escape redemption",1994
+25,Forrest Gump,"Drama Romance Comedy",Robert Zemeckis,"history journey kindness love destiny",1994
